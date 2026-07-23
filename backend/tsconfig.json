@@ -7,11 +7,11 @@
 
     // Environment Settings
     // See also https://aka.ms/tsconfig/module
-    "module": "commonjs",
-    "target": "ES2020",
-    "types": [],
+    "module": "NodeNext",
+    "target": "ES2022",
+    "types": ["node"],
     // For nodejs:
-    "lib": ["ES2020"],
+    "lib": ["ES2022"],
     // "types": ["node"],
     // and npm install -D @types/node
 
@@ -41,11 +41,9 @@
     "jsx": "react-jsx",
     "verbatimModuleSyntax": false,
     "isolatedModules": true,
-    "moduleDetection": "force",
+    "moduleDetection": "force"
   }
 }
-
-
 
 // {
 //   "compilerOptions": {

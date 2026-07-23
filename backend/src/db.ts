@@ -3,7 +3,7 @@ import { createClient } from "redis";
 
 type RedisClientType = ReturnType<typeof createClient>;
 
-dotenv.config({ path: "./../.env" });
+dotenv.config({ path: "./.env" });
 
 export async function getClient(): Promise<RedisClientType> {
   const client = createClient({
